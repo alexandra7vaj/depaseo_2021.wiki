@@ -1,14 +1,23 @@
 Bienvenidos a nuestra web DePaseo!
-Aquí podras crear tu propia ruta turística, como Hansel y Gretel de cuento Hermanos Grimm, "lanzando" las "piedras" para marcar el camino.
+Aquí podrás crear tu propia ruta turística, como Hansel y Gretel del cuento de los Hermanos Grimm, "lanzando" las "piedras" para marcar el camino.
 
-Acción:
+Pasos a seguir:
 
-1. Entras en la web: reguistrarse o entrar como usuario existido;
-2. Trias Crear nueva ruta (o si ya la tienes: podras compartir la con otros usuarios o utilizar la);
+1. Entras en la web: registrarse o entrar como usuario existente.
 
-             > Saliendo de casa o estando en el citio "neutro" - "lanzas" tu primera "piedra";
-             > Durante el paseo puedes "lanzar" tantas "piedras" que te hace faltará.
+2. Podrás elegir múltiples opciones:
 
-3. Cuando ya decides que tu paseo ya esta acabado, gurdas la ruta.
+> 2.1.Crear una nueva ruta (o si ya la tienes: podrás compartirla con otros usuarios o utilizarla);
 
-Las rutas podras utilizar siempre en on-line / of-line.
+              > Saliendo de casa o estando en el sitio "neutro" - "lanzas" tu primera "piedra";
+              > Durante el paseo puedes "lanzar" tantas "piedras" como te apetezca.
+              > Cuando decidas que tu paseo ya está acabado, puedes guardar la ruta.
+
+> 2.2. Modificar una de tus rutas.
+
+> 2.3. Eliminarlas.
+
+> 2.4. Acceder al listado de rutas creadas por otros usuarios.
+
+
+3. Las rutas las podrás utilizar en modo on-line y off-line.
