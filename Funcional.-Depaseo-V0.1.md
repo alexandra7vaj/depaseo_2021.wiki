@@ -17,12 +17,11 @@
          >Delete route
          >Update route
 * Upload Image
-* Add Image:
-      >upload image option (Route to mongoDB)
-      >1:1 - bidirectional (RouteImage <> Route)
-  
-      >upload image option (User to mongoDB)
-      >1:1 - bidirectional (UserImage <> User)
+> * Add Image:
+> upload image option (Route to mongoDB)
+> 1:1 - bidirectional (RouteImage <> Route)
+> upload image option (User to mongoDB)
+>1:1 - bidirectional (UserImage <> User)
 
 
 
